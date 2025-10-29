@@ -1,0 +1,64 @@
+body{ 
+    background:black url(background.jpg);
+    display: flex;
+    justify-content: center;/**/
+    flex-direction: column;
+    align-items: center;
+    font-family:  Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+div {
+    background: url(transparent_white.png);
+    padding: 10;
+    margin: 5;
+}
+.first-box {
+    border: 10px solid black;
+    padding:30px;
+    font-weight: 400;
+}
+.secound-box {
+    border: solid 10px white;
+    display: block;
+}
+form {
+    text-align: left;
+    width: 300px;
+    margin: 20px auto 0;
+}
+form label {
+    display: block;
+    width: 290px;
+    padding: 5px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: bold;
+    background: #333;
+    color: white;
+}
+form input {
+    display: block;
+    width: 290px;
+    padding: 5px;
+    margin: 0 0 10px;
+    border: none;
+    font-size: 22px;
+    font-family: Georgia, Times, serif;
+    font-style: italic;
+}
+form input[type=submit]{
+    background: #970f0f;
+    color: white;
+    cursor: pointer;
+    width: 300px;
+}
+h1 {
+    font-size: 40px;
+    font-weight: 400;
+}
+p {
+    color: gray;
+}
+footer
